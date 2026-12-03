@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EasyStock · 个人投资与行情工作台</title>
+    <meta name="description" content="EasyStock — 个人理财与投资学习工作台：A 股综合分析、收盘日报、实时快讯、股友讨论与持仓跟踪。" />
+    <meta name="theme-color" content="#141314" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="EasyStock · 个人投资与行情工作台" />
+    <meta property="og:description" content="EasyStock 个人理财与投资学习工作台：A 股综合分析、收盘日报、实时快讯与持仓跟踪。" />
+    <script>
+      // 初始主题：避免首屏闪烁
+      (function () {
+        var t = localStorage.getItem("astock_theme") || "light";
+        document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

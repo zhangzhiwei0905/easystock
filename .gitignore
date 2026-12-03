@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 环境变量与本地密钥（仅保留模板 .env.example）
+.env
+*.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# 数据库、日志、证书与运行产物
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+backend/astock.db*
+backend/reports/
+logs/
+*.log
+*.pid
+*.pem
+*.key
+*.p12
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist.new/
+frontend/dist.prev/
+frontend/.vite/
+
+# Editor / OS / 本地个人工作流
+.DS_Store
+.vscode/
+.idea/
+.claude/
+.codex/
+.zcode/
+.trellis/
+A股日报/
