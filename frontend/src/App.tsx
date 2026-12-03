@@ -448,7 +448,18 @@ function AppShell() {
         </main>
         <footer className="mx-auto max-w-[1440px] px-4 pb-8 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-2 border-t border-[var(--color-line-soft)] pt-5 text-xs leading-5 text-[var(--color-ink-faint)] sm:flex-row sm:items-center sm:justify-between">
-            <p>EasyStock · 个人持仓与行情看板</p>
+            <div className="flex flex-wrap items-center gap-2">
+              <span>EasyStock · 个人持仓与行情看板</span>
+              <span aria-hidden="true">·</span>
+              <a
+                href="https://linux.do"
+                target="_blank"
+                rel="noreferrer"
+                className="font-medium text-[var(--color-ink-soft)] underline-offset-4 transition-colors hover:text-[var(--color-ink)] hover:underline"
+              >
+                LINUX DO
+              </a>
+            </div>
             <p>数据来自公开接口，仅供学习参考，不构成投资建议</p>
           </div>
         </footer>

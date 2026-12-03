@@ -1,5 +1,8 @@
 # EasyStock
 
+[![LINUX DO](https://img.shields.io/badge/Community-LINUX%20DO-141314?style=flat-square&logo=linux&logoColor=white)](https://linux.do)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+
 面向 A 股个人投资者的轻量级行情分析、实时持仓看板与盘中交流系统。前后端分离架构，开箱支持深浅双主题、A 股「涨红跌绿」视觉语义与桌面/移动端响应式布局。
 
 > **开源说明**：本仓库为 EasyStock 当前可用版本的开源快照（遵循 [MIT License](LICENSE) 开放全部源码），欢迎自行部署、学习或 Fork 后二次开发。作者后续仍以自用迭代与个人部署为主，本仓库不承诺持续同步更新或处理 Issue / PR。
@@ -11,7 +14,7 @@
 - **实时快讯与持仓命中**：聚合多渠道财经快讯，支持按数据源筛选、要闻/仅看持仓自选命中过滤、关键词搜索，以及右侧固定要闻速览与 AI 摘要。
 - **板块龙头与行业知识库**：板块涨跌幅监测、产业链图谱与主题知识沉淀。
 - **盘中实时聊天室 & 动态弹幕**：仅限登录用户访问，支持 WebSocket 实时推送与 HTTP 轮询自动降级、观点标签（看多/看空）、顶条滚动轨道 / 顶部双轨飘屏弹幕与 6 位代码点击直达个股抽屉。
-- **多渠道无密码登录与账号合并**：支持 **手机短信验证码（阿里云 PNS）**、**邮箱验证码（163 / QQ / Gmail SMTP）** 与 **Linux.do Connect OAuth2** 一键登录；支持在个人设置中绑定多种方式，若目标渠道曾独立登录，系统会在同一事务内自动合并双方持仓、流水、自选分组与管理员权限为同一账号。
+- **多渠道无密码登录与账号合并**：支持 **手机短信验证码（阿里云 PNS）**、**邮箱验证码（163 / QQ / Gmail SMTP）** 与 **[LINUX DO Connect](https://connect.linux.do) OAuth2** 一键登录；支持在个人设置中绑定多种方式，若目标渠道曾独立登录，系统会在同一事务内自动合并双方持仓、流水、自选分组与管理员权限为同一账号。
 - **管理后台（`/admin`）**：独立密码或管理员账号登录，支持查看用户活跃时长、持仓/自选统计、AI 请求与 Token 审计日志，以及在线配置大模型与系统提示词。
 
 ## 界面预览
@@ -105,6 +108,10 @@ backend/.venv/bin/pytest backend/tests/test_auth_routes.py backend/tests/test_au
 # 前端代码检查与构建
 cd frontend && npm run lint && npm run build
 ```
+
+## 社区与致谢
+
+- 感谢 [LINUX DO](https://linux.do) 社区提供的开放交流氛围与 OAuth2 登录接入支持（真诚、友善、团结、专业，欢迎前往 [https://linux.do](https://linux.do) 交流分享）。
 
 ## 免责声明
 
