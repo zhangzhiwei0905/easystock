@@ -14,6 +14,28 @@
 - **多渠道无密码登录与账号合并**：支持 **手机短信验证码（阿里云 PNS）**、**邮箱验证码（163 / QQ / Gmail SMTP）** 与 **Linux.do Connect OAuth2** 一键登录；支持在个人设置中绑定多种方式，若目标渠道曾独立登录，系统会在同一事务内自动合并双方持仓、流水、自选分组与管理员权限为同一账号。
 - **管理后台（`/admin`）**：独立密码或管理员账号登录，支持查看用户活跃时长、持仓/自选统计、AI 请求与 Token 审计日志，以及在线配置大模型与系统提示词。
 
+## 界面预览
+
+> 注：以下展示截图均基于本地示例账号与示范蓝筹持仓生成。
+
+### 1. 多渠道登录（手机 / 邮箱验证码 + Linux.do 一键登录）
+![登录界面](docs/screenshots/01-login.png)
+
+### 2. 全站置顶大盘条 & 我的持仓（7:5 非对称概览）
+![我的持仓](docs/screenshots/02-portfolio.png)
+
+### 3. 盘中实时聊天室 & 顶条动态弹幕
+![聊天室与弹幕](docs/screenshots/03-chat-danmaku.png)
+
+### 4. 个股 / ETF 综合研究（分时与前复权日K）
+![个股综合分析](docs/screenshots/04-stock-detail.png)
+
+### 5. 多源实时快讯 & 持仓自选智能命中
+![实时快讯](docs/screenshots/05-news.png)
+
+### 6. 板块龙头监测（浅色主题）
+![板块龙头浅色主题](docs/screenshots/06-leaders-light.png)
+
 ## 技术栈
 
 - **后端**：Python 3.9+ / FastAPI / Uvicorn / SQLite / `mootdx` / `httpx` / `pandas` / `stockstats`
